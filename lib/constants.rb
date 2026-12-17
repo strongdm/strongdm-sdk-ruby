@@ -483,6 +483,7 @@ module SDM
   module QueryCategory
     KUBERNETES = "k8s"
     DATASOURCES = "queries"
+    LLM = "llm"
     RDP = "rdp"
     SSH = "ssh"
     WEB = "web"

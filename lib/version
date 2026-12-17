@@ -13,5 +13,5 @@
 # limitations under the License.
 #
 module SDM
-  VERSION = "18.6.0"
+  VERSION = "18.7.0"
 end

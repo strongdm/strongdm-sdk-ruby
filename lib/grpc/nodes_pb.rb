@@ -87,7 +87,7 @@ Google::Protobuf::DescriptorPool.generated_pool.build do
         optional :relay, :message, 1, "v1.Relay"
         optional :gateway, :message, 2, "v1.Gateway"
         optional :proxy_cluster, :message, 3, "v1.ProxyCluster"
-        optional :ai_router, :message, 4, "v1.AIRouter"
+        optional :agent_gateway, :message, 4, "v1.AgentGateway"
       end
     end
     add_message "v1.Relay" do
@@ -123,7 +123,7 @@ Google::Protobuf::DescriptorPool.generated_pool.build do
       optional :tags, :message, 4, "v1.Tags"
       repeated :maintenance_windows, :message, 5, "v1.NodeMaintenanceWindow"
     end
-    add_message "v1.AIRouter" do
+    add_message "v1.AgentGateway" do
       optional :id, :string, 1
       optional :name, :string, 2
       optional :address, :string, 3
@@ -156,6 +156,6 @@ module V1
   Relay = ::Google::Protobuf::DescriptorPool.generated_pool.lookup("v1.Relay").msgclass
   Gateway = ::Google::Protobuf::DescriptorPool.generated_pool.lookup("v1.Gateway").msgclass
   ProxyCluster = ::Google::Protobuf::DescriptorPool.generated_pool.lookup("v1.ProxyCluster").msgclass
-  AIRouter = ::Google::Protobuf::DescriptorPool.generated_pool.lookup("v1.AIRouter").msgclass
+  AgentGateway = ::Google::Protobuf::DescriptorPool.generated_pool.lookup("v1.AgentGateway").msgclass
   NodeMaintenanceWindow = ::Google::Protobuf::DescriptorPool.generated_pool.lookup("v1.NodeMaintenanceWindow").msgclass
 end
